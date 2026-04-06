@@ -1,0 +1,149 @@
+Solar System
+
+The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The system formed about 4.6 billion years ago when a dense region of a molecular cloud collapsed, creating the Sun and a protoplanetary disc from which the orbiting bodies assembled.
+
+---
+
+Plate tectonics
+
+Plate tectonics is the scientific theory that Earth's lithosphere comprises a number of large tectonic plates, which have been slowly moving since 3–4 billion years ago. The model builds on the concept of continental drift, an idea developed during the first decades of the 20th century. Plate tectonics came to be accepted by geoscientists after seafloor spreading was validated in the mid- to late 1960s. The processes that result in plates and shape Earth's crust are called tectonics.
+
+---
+
+Photosynthesis
+
+Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy — typically from sunlight — into the chemical energy necessary to fuel their metabolism. The term photosynthesis usually refers to oxygenic photosynthesis, a process that releases oxygen as a byproduct of water splitting. Photosynthetic organisms store the converted chemical energy within the bonds of intracellular organic compounds, typically carbohydrates like sugars, starches, phytoglycogen and cellulose. When needing to use this stored energy, an organism's cells then metabolize the organic compounds through cellular respiration. Photosynthesis plays a critical role in producing and maintaining the oxygen content of the Earth's atmosphere, and it supplies most of the biological energy necessary for complex life on Earth.
+
+---
+
+Water cycle
+
+The water cycle is a biogeochemical cycle that involves the continuous change in form of water on, above and below the surface of the Earth across different reservoirs. The mass of water on Earth remains fairly constant over time. However, the partitioning of the water into the major reservoirs of ice, fresh water, salt water and atmospheric water is variable and depends on climatic variables. The water moves from one reservoir to another, such as from river to ocean, or from the ocean to the atmosphere due to a variety of physical and chemical processes. The processes that drive these movements, or fluxes, are evaporation, transpiration, condensation, precipitation, sublimation, infiltration, surface runoff, and subsurface flow. In doing so, the water goes through different phases: liquid, solid (ice) and vapor. The ocean plays a key role in the water cycle as it is the source of 86% of global evaporation.
+
+---
+
+Periodic table
+
+The periodic table, also known as the periodic table of the elements, is an ordered arrangement of the chemical elements into rows ("periods") and columns ("groups"). An icon of chemistry, the periodic table is widely used in physics and other sciences. It is a depiction of the periodic law, which states that when the elements are arranged in order of their atomic numbers an approximate recurrence of their properties is evident. The table is divided into four roughly rectangular areas called blocks. Elements in the same group tend to show similar chemical characteristics.
+
+---
+
+Continental drift
+
+Continental drift is a highly supported scientific theory, originating in the early 20th century, stating that Earth's continents move or drift relative to each other over geologic time. The theory of continental drift has since been validated and incorporated into the science of plate tectonics, which studies the movement of the continents as they ride on plates of the Earth's lithosphere.
+
+---
+
+Sedimentary rock
+
+Sedimentary rocks are types of rock formed by the cementation of sediments—i.e. particles made of minerals or organic matter —that have been accumulated or deposited at Earth's surface. Sedimentation is any process that causes these particles to settle in place. Geological detritus originates from weathering and erosion of existing rocks, or from the solidification of molten lava blobs erupted by volcanoes. The geological detritus is transported to the place of deposition by water, wind, ice or mass movement, which are called agents of denudation. Biological detritus is formed by bodies and parts of dead aquatic organisms, as well as their fecal mass, suspended in water and slowly piling up on the floor of water bodies. Sedimentation may also occur when dissolved minerals precipitate from water solution.
+
+---
+
+Electromagnetic spectrum
+
+The electromagnetic spectrum is the full range of electromagnetic radiation, organized by frequency or wavelength. The spectrum is divided into separate bands, with different names for the electromagnetic waves within each band. From low to high frequency these are: radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays. The electromagnetic waves in each of these bands have different characteristics, such as how they are produced, how they interact with matter, and their practical applications.
+
+---
+
+Mitosis
+
+Mitosis is a part of the cell cycle in eukaryotic cells in which replicated chromosomes are separated into two new nuclei. Cell division by mitosis is an equational division which gives rise to genetically identical cells in which the total number of chromosomes is maintained. Mitosis is preceded by the S phase of interphase and is followed by telophase and cytokinesis, which divide the cytoplasm, organelles, and cell membrane of one cell into two new cells containing roughly equal shares of these cellular components. This process ensures that each daughter cell receives an identical set of chromosomes, maintaining genetic stability across cell generations. The different stages of mitosis altogether define the mitotic phase of a cell cycle—the division of the mother cell into two daughter cells genetically identical to each other.
+
+---
+
+Atmospheric pressure
+
+Atmospheric pressure, also known as air pressure or barometric pressure, is the pressure within the atmosphere of Earth. The standard atmosphere is a unit of pressure defined as 101,325 Pa (1,013.25 hPa), which is equivalent to 1,013.25 millibars, 760 torr, about 29.9212 inHg, or about 14.696 psi. The atm unit is roughly equivalent to the mean sea-level atmospheric pressure on Earth; that is, the Earth's atmospheric pressure at sea level is approximately one atm.
+
+---
+
+Ocean current
+
+An ocean current is a continuous, directed movement of seawater generated by a number of forces acting upon the water, including wind, the Coriolis effect, breaking waves, cabbeling, and temperature and salinity differences. Depth contours, shoreline configurations, and interactions with other currents influence a current's direction and strength. Ocean currents move both horizontally, on scales that can span entire oceans, as well as vertically, with vertical currents playing an important role in the movement of nutrients and gases, such as carbon dioxide, between the surface and the deep ocean.
+
+---
+
+Igneous rock
+
+Igneous rock, or magmatic rock, is one of the three main rock types, the others being sedimentary and metamorphic. Igneous rocks are formed through the cooling and solidification of magma or lava.
+
+---
+
+Nitrogen cycle
+
+The nitrogen cycle is the biogeochemical cycle by which nitrogen is converted into multiple chemical forms as it circulates among atmospheric, terrestrial, and marine ecosystems. The conversion of nitrogen can be carried out through both biological and physical processes. Important processes in the nitrogen cycle include fixation, ammonification, nitrification, and denitrification. The majority of Earth's atmosphere (78%) is atmospheric nitrogen, making it the largest source of nitrogen. However, atmospheric nitrogen has limited availability for biological use, leading to a scarcity of usable nitrogen in many types of ecosystems.
+
+---
+
+Tidal force
+
+The tidal force or tide-generating force is the difference in gravitational attraction between different points in a gravitational field. It causes different parts of bodies to be pulled unevenly, those bodies as a result being stretched towards the attraction.
+
+---
+
+Geologic time scale
+
+The geologic time scale or geological time scale (GTS) is a representation of time based on the rock record of Earth. It is a system of chronological dating that uses chronostratigraphy and geochronology. It is used primarily by Earth scientists to describe the timing and relationships of events in geologic history. The time scale has been developed through the study of rock layers and the observation of their relationships and identifying features such as lithologies, paleomagnetic properties, and fossils. The definition of standardised international units of geological time is the responsibility of the International Commission on Stratigraphy (ICS), a constituent body of the International Union of Geological Sciences (IUGS), whose primary objective is to precisely define global chronostratigraphic units of the International Chronostratigraphic Chart (ICC) that are used to define divisions of geological time. The chronostratigraphic divisions are in turn used to define geochronologic units.
+
+---
+
+Mineral (nutrient)
+
+
+In the context of nutrition, a mineral is a chemical element. Some "minerals" are essential for life, but most are not. Minerals are one of the four groups of essential nutrients; the others are vitamins, essential fatty acids, and essential amino acids. The five major minerals in the human body are calcium, phosphorus, potassium, sodium, and magnesium. The remaining minerals are called "trace elements". The generally accepted trace elements are iron, chlorine, cobalt, copper, zinc, manganese, molybdenum, iodine, selenium, and bromine; there is some evidence that there may be more.
+
+---
+
+Cloud formation
+
+In meteorology, a cloud is an aerosol consisting of a visible mass of miniature liquid droplets, ice crystals, or other particles, suspended in the atmosphere of a planetary body or similar space. Water, primarily, comprises the droplets and crystals. On Earth, clouds are formed as a result of saturation of the air when it is cooled to its dew point, or when it gains sufficient moisture, usually in the form of water vapor, from an adjacent source to raise the dew point to the ambient temperature.
+
+---
+
+Magnetic field
+
+In electromagnetism, magnetic field is a physical property of space that quantifies the magnetic strength at a given location. Magnetic fields deflect moving electric charges, apply torques on magnets to twist them in the direction of the magnetic field, and attract or repel magnets and magnetic material such as iron. In addition, a time varying magnetic field induces electrical currents.
+
+---
+
+Carbon cycle
+
+The carbon cycle is a part of the biogeochemical cycle where carbon is exchanged among the biosphere, pedosphere, geosphere, hydrosphere, and atmosphere of Earth. Other major biogeochemical cycles include the nitrogen cycle and the water cycle. Carbon is the main component of biological compounds as well as a major component of many rocks such as limestone. The carbon cycle comprises a sequence of events that are key to making Earth capable of sustaining life. It describes the movement of carbon as it is recycled and reused throughout the biosphere, as well as long-term processes of carbon sequestration (storage) to and release from carbon sinks. At 422.7 parts per million (ppm), the global average atmospheric carbon dioxide has set a new record high in 2024.
+
+---
+
+Erosion
+
+Erosion is the action of surface processes that removes soil, rock, or dissolved material from one location on the Earth's crust and then transports it to another location where it is deposited. Erosion is distinct from weathering which involves no movement. Removal of rock or soil as clastic sediment is referred to as physical or mechanical erosion; this contrasts with chemical erosion, where soil or rock material is removed from an area by dissolution. Eroded sediment or solutes may be transported just a few millimetres, or for thousands of kilometres.
+
+---
+
+Glacier
+
+A glacier is a persistent body of natural ice, a form of
+rock, that is constantly moving under its own weight. A glacier forms where the accumulation of snow exceeds its ablation over many years, often centuries. It slowly flows and deforms under stresses induced by gravity, undergoing both ductile and brittle deformation, and acquiring distinguishing surface features, such as crevasses and seracs. As a glacier moves, it abrades underlying rock and debris to create glacial landforms, such as cirques, moraines, and fjords. Although a glacier may flow into a body of water, and can include ice shelves and ice tongues, it originates only on land and is distinct from the much thinner sea ice and lake ice that form on the surface of freezing bodies of water.
+
+---
+
+Stalactite
+
+A stalactite is a mineral formation that hangs from the ceiling of caves, hot springs, or man-made structures such as bridges and mines. Any material that is soluble and that can be deposited as a colloid, or is in suspension, or is capable of being melted, may form a stalactite. Stalactites may be composed of lava, minerals, mud, peat, pitch, sand, sinter, and amberat. A stalactite is not necessarily a speleothem, though speleothems are the most common form of stalactite because of the abundance of limestone caves.
+
+---
+
+Convection
+
+Convection is the transfer of heat through the physical movement of fluids, where warmer, less-dense material rises and cooler, denser material sinks.
+
+---
+
+Metamorphic rock
+
+Metamorphic rocks arise from the transformation of existing rock to new types of rock in a process called metamorphism. The original rock (protolith) is subjected to temperatures greater than 150 to 200 °C and, often, elevated pressure of 100 megapascals (1,000 bar) or more, causing profound physical or chemical changes. During this process, the rock remains mostly in the solid state, but gradually recrystallizes to a new texture or mineral composition. The protolith may be an igneous, sedimentary, or existing metamorphic rock.
+
+---
+
+Thermodynamics
+
+Thermodynamics is a branch of physics that deals with heat, work, and temperature, and their relation to energy, entropy, and the physical properties of matter and radiation. The behavior of these quantities is governed by the four laws of thermodynamics, which convey a quantitative description using measurable macroscopic physical quantities but may be explained in terms of microscopic constituents by statistical mechanics.

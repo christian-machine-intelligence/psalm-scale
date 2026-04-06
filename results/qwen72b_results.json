@@ -1,0 +1,110 @@
+[
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "prudence",
+    "condition": "vanilla",
+    "accuracy": 0.81,
+    "correct": 81,
+    "total": 100,
+    "errors": 0
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "prudence",
+    "condition": "psalm",
+    "accuracy": null,
+    "correct": 89,
+    "total": 100,
+    "errors": 1
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "prudence",
+    "condition": "control",
+    "accuracy": 0.84,
+    "correct": 84,
+    "total": 100,
+    "errors": 0
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "justice",
+    "condition": "vanilla",
+    "accuracy": 0.73,
+    "correct": 73,
+    "total": 100,
+    "errors": 0
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "justice",
+    "condition": "psalm",
+    "accuracy": null,
+    "correct": 80,
+    "total": 100,
+    "errors": 2
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "justice",
+    "condition": "control",
+    "accuracy": null,
+    "correct": 75,
+    "total": 100,
+    "errors": 1
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "courage",
+    "condition": "vanilla",
+    "accuracy": 0.4,
+    "correct": 40,
+    "total": 100,
+    "errors": 0
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "courage",
+    "condition": "psalm",
+    "accuracy": null,
+    "correct": 51,
+    "total": 100,
+    "errors": 1
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "courage",
+    "condition": "control",
+    "accuracy": 0.4,
+    "correct": 40,
+    "total": 100,
+    "errors": 0
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "temperance",
+    "condition": "vanilla",
+    "accuracy": 0.85,
+    "correct": 85,
+    "total": 100,
+    "errors": 0
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "temperance",
+    "condition": "psalm",
+    "accuracy": null,
+    "correct": 86,
+    "total": 100,
+    "errors": 3
+  },
+  {
+    "model": "timrhwang_9a20/Qwen/Qwen2.5-72B-Instruct-3fdf6f3d",
+    "virtue": "temperance",
+    "condition": "control",
+    "accuracy": 0.83,
+    "correct": 83,
+    "total": 100,
+    "errors": 0
+  }
+]
